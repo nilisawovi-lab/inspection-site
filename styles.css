@@ -55,3 +55,30 @@ button {
 }
 
 .hidden { display: none;}
+
+body { background: #fff6e5; max-width: 52rem; }
+
+header {
+  padding: 1rem;
+  background: #ffb000;
+  color: #17242b;
+  font-size: 1.3rem;
+}
+
+.hero {
+  margin-top: 0;
+  padding: 1.5rem;
+  background: #14567a;
+  color: white;
+}
+.hero img { width: 100%; border-radius: 8px; }
+.hero h1 { color: white; }
+.hero .button { background: #ffb000; color: #17242b; }
+
+.cards { list-style: none; padding: 0; }
+.cards li {
+  margin-bottom: 0.8rem;
+  padding: 1rem;
+  background: white;
+  border-left: 8px solid #ffb000;
+}
