@@ -32,3 +32,31 @@ b { display: block; font-size: 1.7rem; }
 .dark { background: #14567a; color: white; }
 .prices p { margin: 0; padding: 1.2rem; border: 2px dashed #ffb000; }
 footer { padding: 1.5rem 6%; background: #132a38; color: white; }
+
+.hero { position: relative; isolation: isolate; background: #132a38; }
+
+.slides, .slides span, .hero::after { position: absolute; inset: 0; }
+.slides { z-index: -2; }
+
+.slides span { background: center / cover no-repeat; opacity: 0; animation: fade 18s infinite; }
+.slides span:nth-child(1) { background-image: url("images/slide1.jpg"); }
+.slides span:nth-child(2) { background-image: url("images/slide2.jpg"); animation-delay: 6s; }
+.slides span:nth-child(3) { background-image: url("images/slide3.jpg"); animation-delay: 12s; }
+
+/* dark layer so the white text stays readable */
+.hero::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(10,30,42,.88), rgba(10,30,42,.35));
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  8%, 33% { opacity: 1; }
+  41%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slides span { animation: none; }
+  .slides span:first-child { opacity: 1; }
+}
