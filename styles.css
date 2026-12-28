@@ -34,3 +34,22 @@ section {
 .note {
     font-size: 0.9rem;
 }
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem;
+    font: inherit;
+}
+
+button {
+    margin-top: 1.5rem;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}

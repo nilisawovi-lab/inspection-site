@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Request an inspection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="index.html">Back to home</a>
+    <h1>Request an inspection</h1>
+    <p>This is a request. Your date is confirmed only after we agree it.</p>
+
+    <form>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone with country code</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="country">Country you live in</label>
+        <input type="text" id="country" name="country" required>
+
+        <label for="site">Site area and GhanaPost GPS</label>
+        <input type="text" id="site" name="site" required>
+
+        <label for="stage">Building stage</label>
+        <select id="stage" name="stage">
+            <option>Foundation</option>
+            <option>Reinforcement before concrete</option>
+            <option>Roofing</option>
+            <option>Finishing</option>
+        </select>
+
+        <label for="first">Preferred date and time (Ghana time)</label>
+        <input type="datetime-local" id="first" name="first" required>
+
+        <label for="second">Second choice (Ghana time)</label>
+        <input type="datetime-local" id="second" name="second">
+
+        <label for="hazards">Known disputes or hazards</label>
+        <textarea id="hazards" name="hazards" rows="4"></textarea>
+
+        <button type="button" class="button">Send request</button>
+    </form>
+</body>
+</html>
