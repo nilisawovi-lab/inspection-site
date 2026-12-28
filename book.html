@@ -55,5 +55,36 @@
 
         <button type="submit" class="button">Send request</button>
     </form>
+
+    <p id="message" role="status"></p>
+
+<script>
+  const form = document.querySelector("form");
+  const button = form.querySelector("button");
+  const message = document.querySelector("#message");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();          // stay on this page
+    button.disabled = true;          // stop double clicks
+    message.textContent = "Sending...";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new URLSearchParams(new FormData(form))
+      });
+      const reply = await response.text();
+
+      if (reply.startsWith("Request received")) {
+        window.location.href = "thankyou.html";
+        return;
+      }
+      message.textContent = reply.startsWith("<") ? "Something went wrong." : reply;
+    } catch (error) {
+      message.textContent = "We could not confirm it was sent. Check your email before trying again.";
+    }
+    button.disabled = false;
+  });
+</script>
 </body>
 </html>

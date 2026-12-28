@@ -63,8 +63,9 @@ function safe(value) {
 }
 
 function page(message) {
-  return HtmlService.createHtmlOutput("<p>" + message + "</p>");
+  return ContentService.createTextOutput(message);
 }
+
 
 function emailHtml() {
   const items = [

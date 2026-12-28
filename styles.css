@@ -85,3 +85,6 @@ header {
 
 .consent { display: flex; gap: 0.6rem; align-items: flex-start; }
 .consent input { width: auto; margin-top: 0.4rem; }
+
+.thanks { margin-top: 3rem; padding: 2rem; text-align: center; background: white; border-top: 8px solid #ffb000; border-radius: 10px; box-shadow: 0 8px 24px rgba(19,42,56,0.15); }
+.badge { font-size: 4rem; }
