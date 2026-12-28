@@ -82,3 +82,6 @@ header {
   background: white;
   border-left: 8px solid #ffb000;
 }
+
+.consent { display: flex; gap: 0.6rem; align-items: flex-start; }
+.consent input { width: auto; margin-top: 0.4rem; }
