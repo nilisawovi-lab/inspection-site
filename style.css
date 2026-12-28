@@ -1,0 +1,36 @@
+:root {
+    --brand: #14567a;
+    --accent: #a3472a;
+}
+
+body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1.25rem;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+    color: var(--brand);
+    line-height: 1.2;
+}
+
+section {
+    margin: 3rem 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    background: var(--accent);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.note {
+    font-size: 0.9rem;
+}
