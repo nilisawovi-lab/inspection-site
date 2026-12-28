@@ -11,7 +11,10 @@
     <h1>Request an inspection</h1>
     <p>This is a request. Your date is confirmed only after we agree it.</p>
 
-    <form>
+    <form action="https://script.google.com/macros/s/AKfycbx0WD5BoN25IpXBy-EEmB0sbTsRTdntlg9wsyLFyAQFS-RBqlaAB3DoaZ5P2d6i3AEA/exec" method="post">
+
+        <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off">
+
         <label for="name">Full name</label>
         <input type="text" id="name" name="name" required>
 
@@ -45,7 +48,7 @@
         <label for="hazards">Known disputes or hazards</label>
         <textarea id="hazards" name="hazards" rows="4"></textarea>
 
-        <button type="button" class="button">Send request</button>
+        <button type="submit" class="button">Send request</button>
     </form>
 </body>
 </html>
