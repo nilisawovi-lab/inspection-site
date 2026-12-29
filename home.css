@@ -60,3 +60,7 @@ footer { padding: 1.5rem 6%; background: #132a38; color: white; }
   .slides span { animation: none; }
   .slides span:first-child { opacity: 1; }
 }
+
+header { flex-wrap: wrap; gap: 0.8rem; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; font-size: 1rem; }
+nav a:not(.button) { color: white; text-decoration: none; }
