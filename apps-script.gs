@@ -1,5 +1,5 @@
 /** @OnlyCurrentDoc */
-const MY_EMAIL = "you@example.com";
+const MY_EMAIL = "nilisawovi@gmail.com";
 const DAILY_LIMIT = 20;
 
 const CHECKLIST = `Thank you for your request. Your date is not confirmed yet.
@@ -22,6 +22,9 @@ function doPost(e) {
   const data = e.parameter;
   if (data.website) return page("Thank you.");
   if (data.consent !== "yes") return page("Please tick the consent box.");
+    if (Object.values(data).some(value => value.length > 1000)) {
+    return page("Please shorten your answers.");
+  }
 
   const email = (data.email || "").trim();
   if (!/^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(email)) {
@@ -39,9 +42,9 @@ function doPost(e) {
 
   MailApp.sendEmail(MY_EMAIL, "New booking received",
                     "Open your bookings sheet to view it.");
-   MailApp.sendEmail(email, "Your inspection request: documents needed",
+  MailApp.sendEmail(email, "Nilanie Inspections: we received your request",
                     CHECKLIST,
-                    { name: "Nilanie Inspections", htmlBody: emailHtml() });
+                    {name: "Nilanie Inspections", htmlBody: emailHtml()});
 
   return page("Request received. Check your email for the document list.");
 }
@@ -65,7 +68,6 @@ function safe(value) {
 function page(message) {
   return ContentService.createTextOutput(message);
 }
-
 
 function emailHtml() {
   const items = [
